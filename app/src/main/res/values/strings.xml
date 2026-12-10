@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">NBrowser</string>
+    <string name="url_hint">Search or enter address</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_forward">Forward</string>
+    <string name="cd_reload">Reload</string>
+    <string name="cd_home">Home</string>
+    <string name="cd_go">Go</string>
+    <string name="cd_tabs">Tabs</string>
+    <string name="cd_menu">Menu</string>
+    <string name="cd_close">Close</string>
+    <string name="panel_tabs">Tabs</string>
+    <string name="panel_downloads">Downloads</string>
+    <string name="panel_privacy">Privacy protection</string>
+    <string name="menu_new_tab">New tab</string>
+    <string name="cd_bookmark">Bookmark</string>
+    <string name="cd_find_prev">Previous match</string>
+    <string name="cd_find_next">Next match</string>
+    <string name="menu_bookmarks">Bookmarks</string>
+    <string name="menu_history">History</string>
+    <string name="menu_find">Find in page</string>
+    <string name="menu_share">Share page</string>
+    <string name="menu_desktop">Desktop site</string>
+    <string name="find_hint">Find in page</string>
+    <string name="library_empty_bookmarks">No bookmarks yet.\nTap the star to bookmark a page.</string>
+    <string name="library_empty_history">No history yet.\nPages you visit will appear here.</string>
+    <string name="clear_history">Clear history</string>
+    <string name="tabs_hint">Tap a tab to switch to it</string>
+    <string name="downloads_empty">No downloads yet.\nFiles you download will appear here.</string>
+
+</resources>
